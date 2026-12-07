@@ -1,0 +1,20 @@
+# Environnement Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Outils Python
+.pytest_cache/
+.mypy_cache/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Environnements et secrets
+.env
+.env.*
+
+# Système
+.DS_Store
+Thumbs.db
